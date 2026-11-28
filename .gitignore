@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Environment variables / secrets
+.envCrawlerApp.java
